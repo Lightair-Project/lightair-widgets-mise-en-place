@@ -1,0 +1,69 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Recent orders",
+  "group": "Recent events"
+ },
+ "rows": {
+  "type": "slider",
+  "label": "Rows",
+  "value": 5,
+  "min": 1,
+  "max": 6,
+  "step": 1,
+  "group": "Recent events"
+ },
+ "kinds": {
+  "type": "dropdown",
+  "label": "Show",
+  "value": "all",
+  "options": {
+   "all": "Every kind",
+   "money": "Donations and cheers",
+   "subs": "Subs and gifts",
+   "follows": "Follows"
+  },
+  "group": "Recent events"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Tomato accent",
+  "value": "#C8402C",
+  "group": "Look"
+ },
+ "units": {
+  "type": "dropdown",
+  "label": "Units",
+  "value": "metric",
+  "options": {
+   "metric": "Metric",
+   "us": "US"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper and board opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

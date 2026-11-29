@@ -1,0 +1,46 @@
+@font-face{font-family:'Zilla Slab';src:url(fonts/zilla-slab-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Zilla Slab';src:url(fonts/zilla-slab-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Patrick Hand';src:url(fonts/patrick-hand-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Mise en Place: order slips and butcher paper, a chalkboard in a wooden frame. Zilla Slab, Patrick Hand. */
+.w { color: #2B2118; font: 500 calc(22px * var(--s)) / 1.25 'Zilla Slab', serif; }
+.paper { position: relative; background: color-mix(in srgb, #FBF6EA calc(var(--pa) * 100%), transparent); border-radius: 6px 6px 0 0; }
+.zz::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 9px; background: linear-gradient(135deg, #FBF6EA 6px, transparent 0) 0 0/16px 16px, linear-gradient(-135deg, #FBF6EA 6px, transparent 0) 0 0/16px 16px; }
+.board { color: #F4F1E8; background: color-mix(in srgb, #27382F calc(var(--pa) * 100%), transparent); border: 6px solid #8A6A44; border-radius: 8px; box-shadow: 0 5px 0 rgba(0,0,0,.35), inset 0 0 40px rgba(0,0,0,.28); }
+.kraft { background: repeating-linear-gradient(97deg, rgba(110,70,20,.07) 0 2px, transparent 2px 9px), color-mix(in srgb, #DFC79C calc(var(--pa) * 100%), transparent); border-radius: 6px; box-shadow: 0 4px 0 rgba(43,33,24,.32); }
+.ch { font-family: 'Patrick Hand', cursive; font-weight: 400; }
+.slab { font-family: 'Zilla Slab', serif; font-weight: 700; }
+.tag { display: inline-block; padding: 0 12px; border-radius: 4px; background: var(--acc); color: #fff; font: 700 calc(17px * var(--s)) / 1.5 'Zilla Slab', serif; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.clip { position: absolute; left: 50%; top: -8px; width: 76px; height: 16px; margin-left: -38px; border-radius: 3px; background: #8A6A44; }
+.sd { display: block; width: 11px; height: 11px; border-radius: 50%; border: 2.5px solid #2B2118; flex: none; }
+.sd.on { background: #2B2118; }
+.dotrow { display: flex; gap: 7px; flex: none; }
+.reduce-motion .anim { animation: none !important; }
+
+.list { position: absolute; inset: 0; padding: 14px 22px 24px; display: flex; flex-direction: column; justify-content: flex-end; gap: 20px; overflow: hidden; -webkit-mask-image: linear-gradient(transparent 0, #000 90px); mask-image: linear-gradient(transparent 0, #000 90px); }
+.wrap { flex: none; filter: drop-shadow(0 3px 0 rgba(43,33,24,.35)); transform-origin: 50% 0; transform: rotate(var(--rot)); margin-left: var(--ml); margin-right: var(--mr); animation: cin .45s ease-out both; transition: opacity .4s ease; }
+@keyframes cin { 0% { transform: translateY(-16px) rotate(calc(var(--rot) + 2deg)); opacity: 0; } 100% { transform: rotate(var(--rot)); opacity: 1; } }
+.wrap.gone { opacity: 0; }
+.slip { padding: 10px 18px 8px; border-radius: 5px 5px 0 0; }
+.slip::before { content: ""; position: absolute; left: 50%; top: -6px; width: 44px; height: 10px; margin-left: -22px; border-radius: 3px; background: #6d5a44; }
+.top { display: flex; align-items: center; gap: 8px; }
+.nm { font-weight: 700; font-size: calc(23px * var(--s)); line-height: 1.1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.role { font-size: calc(16px * var(--s)); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; border-radius: 4px; padding: 0 7px; line-height: 1.5; flex: none; }
+.pf { width: 18px; height: 18px; margin-left: auto; opacity: .6; flex: none; }
+.tx { font-size: calc(24px * var(--s)); line-height: 1.18; margin-top: 2px; overflow-wrap: anywhere; }
+.tx img.emote { height: 1.3em; margin: 0 2px; vertical-align: -.3em; }
+.reduce-motion .wrap { animation: cfade .3s ease both; }
+@keyframes cfade { from { opacity: 0; transform: rotate(var(--rot)); } to { opacity: 1; transform: rotate(var(--rot)); } }

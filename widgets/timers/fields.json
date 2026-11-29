@@ -1,0 +1,79 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Kitchen timers",
+  "group": "Timers"
+ },
+ "timers": {
+  "type": "textfield",
+  "label": "Timers (one per line: name, minutes; up to 4)",
+  "value": "Pasta, 12\nSauce, 15\nGarlic bread, 9\nDough rest, 25",
+  "group": "Timers"
+ },
+ "t1": {
+  "type": "button",
+  "label": "Start or pause timer 1 (again when it rings: reset)",
+  "group": "Buttons"
+ },
+ "t2": {
+  "type": "button",
+  "label": "Start or pause timer 2 (again when it rings: reset)",
+  "group": "Buttons"
+ },
+ "t3": {
+  "type": "button",
+  "label": "Start or pause timer 3 (again when it rings: reset)",
+  "group": "Buttons"
+ },
+ "t4": {
+  "type": "button",
+  "label": "Start or pause timer 4 (again when it rings: reset)",
+  "group": "Buttons"
+ },
+ "resetAll": {
+  "type": "button",
+  "label": "Reset every timer",
+  "group": "Buttons"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Tomato accent",
+  "value": "#C8402C",
+  "group": "Look"
+ },
+ "units": {
+  "type": "dropdown",
+  "label": "Units",
+  "value": "metric",
+  "options": {
+   "metric": "Metric",
+   "us": "US"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper and board opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

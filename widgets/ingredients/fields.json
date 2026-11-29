@@ -1,0 +1,99 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Ingredients",
+  "group": "List"
+ },
+ "items": {
+  "type": "textfield",
+  "label": "Ingredients (one per line: name | metric | US; just name | amount is fine; up to 6)",
+  "value": "Spaghetti | 200 g | 7 oz\nButter | 30 g | 2 tbsp\nGarlic | 4 cloves\nFlat leaf parsley | a handful\nBlack pepper | to taste\nSalt for the water | 10 g | 2 tsp",
+  "group": "List"
+ },
+ "next": {
+  "type": "button",
+  "label": "Tick off the next one",
+  "group": "Buttons"
+ },
+ "undo": {
+  "type": "button",
+  "label": "Untick the last one",
+  "group": "Buttons"
+ },
+ "clear": {
+  "type": "button",
+  "label": "Untick everything",
+  "group": "Buttons"
+ },
+ "tick1": {
+  "type": "button",
+  "label": "Tick or untick number 1",
+  "group": "Buttons"
+ },
+ "tick2": {
+  "type": "button",
+  "label": "Tick or untick number 2",
+  "group": "Buttons"
+ },
+ "tick3": {
+  "type": "button",
+  "label": "Tick or untick number 3",
+  "group": "Buttons"
+ },
+ "tick4": {
+  "type": "button",
+  "label": "Tick or untick number 4",
+  "group": "Buttons"
+ },
+ "tick5": {
+  "type": "button",
+  "label": "Tick or untick number 5",
+  "group": "Buttons"
+ },
+ "tick6": {
+  "type": "button",
+  "label": "Tick or untick number 6",
+  "group": "Buttons"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Tomato accent",
+  "value": "#C8402C",
+  "group": "Look"
+ },
+ "units": {
+  "type": "dropdown",
+  "label": "Units",
+  "value": "metric",
+  "options": {
+   "metric": "Metric",
+   "us": "US"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper and board opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
